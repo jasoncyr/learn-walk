@@ -1,69 +1,68 @@
 <!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>走讀備忘</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>學習走讀</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--k:"LXGW WenKai TC","Kaiti TC","DFKai-SB",serif}
-*{box-sizing:border-box;min-width:0}body{margin:0;background:#edf3ee;color:#17302a;font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
-header{background:#0e5a4a radial-gradient(#ffffff12 1.5px,transparent 1.6px) 0 0/22px 22px;color:#fff;padding:54px max(4vw,20px) 46px;text-align:center;border-bottom:5px solid #f0b83a}
-h1{font:700 clamp(36px,6vw,60px)/1.2 var(--k);margin:0 0 14px}
-header p{max-width:46em;margin:0 auto;color:#dcebe2}
-.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:22px}
-.stats span{background:#093d33;border-radius:999px;padding:6px 18px;font-size:13.5px}.stats b{color:#f0b83a;font-size:19px;margin-right:5px}
-.tools{position:sticky;top:0;z-index:5;background:#edf3eef2;padding:12px max(3vw,14px);display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
-#q{flex:1 1 240px;max-width:520px;padding:11px 20px;font:inherit;background:#fff;border:2px solid #cbdbd1;border-radius:999px;outline:none}#q:focus{border-color:#0e5a4a}
-.se-nav{display:flex;gap:8px}
-.se-nav a,.se-nav span{width:42px;height:42px;display:grid;place-items:center;border-radius:999px 999px 12px 12px;font:700 19px/1 var(--k);text-decoration:none}
-.se-nav a{background:#0e5a4a;color:#fff}.se-nav a:hover{background:#093d33}.se-nav span{background:#dcebe2;color:#9bb3a8}
-.lay{max-width:1280px;margin:auto;padding:10px max(3vw,14px) 40px;display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px;align-items:start}
-.sea{margin-bottom:34px}.sea h2{font:700 27px/1.3 var(--k);color:#093d33;margin:0 0 16px}.sea h2 small{font:400 13px "Noto Sans TC",sans-serif;color:#4d625b;margin-left:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
-.card{background:#fff;border-radius:999px 999px 24px 24px;padding:9px 9px 16px;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .15s}.card:hover{transform:translateY(-4px)}
-.card .ph{position:relative;aspect-ratio:1/.9;border-radius:999px 999px 16px 16px;overflow:hidden;background:#dcebe2}.card img{width:100%;height:100%;object-fit:cover;display:block}
-.date{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);white-space:nowrap;background:#f0b83a;color:#093d33;border-radius:999px;padding:3px 14px;font-size:12.5px;font-weight:700}
-.card .tx{padding:14px 10px 0;display:flex;flex-direction:column;flex:1}
-.card .o{font-size:12.5px;color:#b53f26;font-weight:700}.card h3{font:700 21px/1.4 var(--k);color:#093d33;margin:4px 0 8px}
-.card p{font-size:14px;line-height:1.7;color:#4d625b;margin:0 0 14px}
-.card .c{margin-top:auto;display:flex;justify-content:space-between;font-size:13px;color:#0e5a4a;border-top:2px dotted #cbdbd1;padding-top:10px}
-.cats{position:sticky;top:76px;background:#fff;border-radius:24px;padding:14px 16px}
-.cats summary{font:700 20px/1.3 var(--k);color:#093d33;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;list-style:none}.cats summary small{font:400 12.5px "Noto Sans TC",sans-serif;color:#4d625b}
-.cats ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px}
-.chip{width:100%;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;background:#edf3ee;border:2px solid transparent;border-radius:999px;padding:6px 12px;font:14px/1.4 "Noto Sans TC",sans-serif;color:#17302a;cursor:pointer}
-.chip:hover{border-color:#0e5a4a}.chip[aria-pressed=true]{background:#0e5a4a;color:#fff}.chip i{font-style:normal;font-size:12px;opacity:.7}
-.clr{margin-top:12px;background:#f0b83a;border:0;border-radius:999px;padding:6px 14px;font:700 13px "Noto Sans TC",sans-serif;cursor:pointer}
-.hint{font-size:12px;line-height:1.6;color:#4d625b;margin:12px 2px 0}
-.empty{background:#fff;border-radius:22px;padding:28px;text-align:center;color:#4d625b}
-footer{text-align:center;font-size:13px;color:#4d625b;padding:10px 20px 80px}
-@media(max-width:900px){.lay{grid-template-columns:minmax(0,1fr)}.cats{position:static;order:-1}}
-@media(prefers-reduced-motion:reduce){.card{transition:none}}
-</style><link rel="stylesheet" href="side.css"></head><body>
-<header><h1>走讀備忘</h1><p>把看過的、跟過的導覽整理成可以查的備課筆記。每一場依站點記下現場講了什麼，再補上老師沒講的史料、點評，以及逐句查核與來源。點封面翻開那一場。</p><div class="stats" id="stats"></div></header>
-<div class="tools"><input id="q" type="search" placeholder="找地點、老師或主題，例如：大稻埕、古蹟" aria-label="篩選走讀"><nav class="se-nav" id="seasons" aria-label="依季節跳轉"></nav></div>
-<div class="lay"><main id="list"></main>
-<aside class="cats" aria-label="主題篩選"><details id="cats" open><summary><span>主題篩選</span><small id="cnt"></small></summary><ul id="chips"></ul><button class="clr" id="clr" type="button" hidden>清除篩選，看全部</button><p class="hint">可複選，符合任一主題就會顯示；一場走讀可同時屬於多個主題。</p></details></aside></div>
-<footer>走讀備忘・各場影像與口述來源見該場頁尾</footer>
-<script src="walks.js"></script><script src="side.js" data-root="" data-walk=""></script>
+:root{--ink:#111;--mute:#5c5c5c;--o:#ff5a1f;--od:#b83600}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding:0 clamp(18px,4vw,48px)}
+header{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:30px;align-items:end;padding-top:clamp(48px,9vw,120px);padding-bottom:34px}
+.en{font:800 13px/1 Archivo,system-ui,sans-serif;letter-spacing:.28em;color:var(--od);margin:0 0 18px}
+h1{font-size:clamp(58px,11vw,148px);font-weight:900;line-height:.98;letter-spacing:-.02em;margin:0}
+h1 i{font-style:normal;display:block;width:fit-content;background:linear-gradient(transparent 76%,var(--o) 76% 94%,transparent 94%)}
+.intro p{margin:0 0 20px;color:var(--mute);max-width:30em}
+.stats{display:flex;gap:26px;border-top:2px solid var(--ink);padding-top:12px;font-size:13px;color:var(--mute)}
+.stats b{display:block;font:800 38px/1.1 Archivo,system-ui,sans-serif;color:var(--ink)}
+.tools{position:sticky;top:0;z-index:5;background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tools .w{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+#q{flex:1 1 230px;font:500 17px "Noto Sans TC",sans-serif;border:0;outline:none;padding:8px 2px;background:transparent;border-bottom:2px solid transparent}
+#q:focus{border-bottom-color:var(--o)}
+#chips{display:flex;gap:6px 16px;flex-wrap:wrap}
+.chip{flex:none;background:none;border:0;padding:5px 0;font:500 14px "Noto Sans TC",sans-serif;color:var(--mute);cursor:pointer;border-bottom:3px solid transparent}
+.chip:hover{color:var(--ink)}.chip[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--o)}
+.chip sup{font:500 10px Archivo,sans-serif;margin-left:2px}
+.clr{background:var(--ink);color:#fff;border:0;padding:6px 12px;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) 340px 40px;gap:28px;align-items:center;padding:28px 0;border-bottom:1px solid #111;color:inherit;text-decoration:none}
+.no{font:800 76px/1 Archivo,system-ui,sans-serif;color:transparent;-webkit-text-stroke:1.5px var(--ink);transition:color .2s,-webkit-text-stroke-color .2s}
+.row:hover .no,.row:focus-visible .no{color:var(--o);-webkit-text-stroke-color:var(--o)}
+.row .m{font-size:13px;color:var(--od);font-weight:700}
+.row h2{font-size:clamp(21px,2.3vw,31px);font-weight:900;line-height:1.35;margin:6px 0 10px;text-wrap:balance}
+.row p{margin:0 0 10px;font-size:14.5px;color:var(--mute)}
+.row .c{font-size:13px;font-weight:500}
+.row .ph{aspect-ratio:16/10;overflow:hidden;background:#eee}
+.row img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1);transition:filter .3s,transform .3s}
+.row:hover img,.row:focus-visible img{filter:none;transform:scale(1.04)}
+.ar{font:500 32px/1 Archivo,sans-serif;transition:transform .2s}.row:hover .ar{transform:translateX(8px);color:var(--o)}
+.empty{padding:60px 0;color:var(--mute);border-bottom:1px solid #111}
+footer{padding:26px 0 70px;font-size:13px;color:var(--mute)}
+@media(max-width:980px){header{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr);gap:12px;padding:24px 0}.row .ph{order:-1}.no{font-size:48px}.ar{display:none}#chips{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;flex:1 1 100%}}
+@media(hover:none){.row img{filter:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="w"><div><p class="en">WALK &amp; LEARN</p><h1>學習<i>走讀</i></h1></div>
+<div class="intro"><p>跟過、看過的導覽，整理成可以查的備課筆記。每一場逐站記下現場講了什麼，再補上沒講的史料、點評，以及附來源的查核。</p><div class="stats" id="stats"></div></div></header>
+<div class="tools"><div class="w"><input id="q" type="search" placeholder="搜尋地點、老師、主題" aria-label="搜尋走讀"><div id="chips"></div><button class="clr" id="clr" type="button" hidden>清除</button></div></div>
+<main class="w" id="list"></main>
+<footer class="w">學習走讀　各場影像與口述來源見該場頁尾</footer>
+<script src="walks.js"></script>
 <script>{
-const $=id=>document.getElementById(id), SE=["春","夏","秋","冬"], sel=new Set();
-const key=d=>{let y=+d.slice(0,4),m=+d.slice(5,7);if(m<=2)y--;return y+""+(m>=3&&m<=5?0:m>=6&&m<=8?1:m>=9&&m<=11?2:3)};
+const $=id=>document.getElementById(id), sel=new Set();
 const sum=f=>WALKS.reduce((a,w)=>a+f(w),0);
 $("stats").innerHTML=`<span><b>${WALKS.length}</b>場走讀</span><span><b>${sum(w=>w.n)}</b>個停留點</span><span><b>${sum(w=>w.p)}</b>張照片</span>`;
-const card=w=>{const [y,m,d]=w.d.split("-");return `<a class="card" href="walks/${w.k}/index.html"><div class="ph"><img loading="lazy" src="walks/${w.k}/${w.cover}" alt=""><span class="date">${y}/${m}/${d}${w.dl?"・"+w.dl:""}</span></div><div class="tx"><span class="o">${w.o}</span><h3>${w.t}</h3><p>${w.s}</p><div class="c"><span>${w.n} 站・${w.p} 張照片</span><span>翻開 ›</span></div></div></a>`};
+const all=[...WALKS].sort((a,b)=>a.d.localeCompare(b.d)); // 編號依日期由舊到新
+const row=w=>`<a class="row" href="walks/${w.k}/index.html"><span class="no">${String(all.indexOf(w)+1).padStart(2,"0")}</span><div><span class="m">${w.d.replace(/-/g,".")}${w.dl?"　"+w.dl:""}　/　${w.o}</span><h2>${w.t}</h2><p>${w.s}</p><span class="c">${w.n} 站　${w.p} 張照片</span></div><div class="ph"><img loading="lazy" src="walks/${w.k}/${w.cover}" alt=""></div><span class="ar" aria-hidden="true">→</span></a>`;
 const render=()=>{
  const n=s=>s.replace(/台/g,"臺").toLowerCase(), q=n($("q").value.trim());
- const f=WALKS.filter(w=>(!q||n(w.t+w.o+w.s+w.d).includes(q))&&(!sel.size||w.c.some(c=>sel.has(c)))).sort((a,b)=>b.d.localeCompare(a.d));
- const g={};f.forEach(w=>(g[key(w.d)]??=[]).push(w));
- const ks=Object.keys(g).sort().reverse(), first={};ks.forEach(k=>first[k.slice(-1)]??=k);
- $("seasons").innerHTML=SE.map((x,i)=>first[i]?`<a href="#s${first[i]}">${x}</a>`:`<span title="這一季還沒有走讀">${x}</span>`).join("");
- $("list").innerHTML=ks.length?ks.map(k=>`<section class="sea" id="s${k}"><h2>${k.slice(0,4)} 年${SE[k.slice(-1)]}天<small>${g[k].length} 場</small></h2><div class="grid">${g[k].map(card).join("")}</div></section>`).join(""):`<p class="empty">沒有符合條件的走讀，可以清除搜尋或篩選再看看。</p>`;
- $("cnt").textContent=(q||sel.size)?`${f.length} / ${WALKS.length} 場`:`${WALKS.length} 場`;
+ const f=[...all].reverse().filter(w=>(!q||n(w.t+w.o+w.s+w.d).includes(q))&&(!sel.size||w.c.some(c=>sel.has(c))));
+ $("list").innerHTML=f.length?f.map(row).join(""):`<p class="empty">沒有符合條件的走讀，可以清除搜尋或篩選再看看。</p>`;
  $("clr").hidden=!sel.size;
  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",sel.has(b.dataset.c)));
 };
-$("chips").innerHTML=CATS.map(([id,t])=>`<li><button class="chip" type="button" data-c="${id}"><span>${t}</span><i>${WALKS.filter(w=>w.c.includes(id)).length}</i></button></li>`).join("");
+// 只顯示目前有場次的主題
+$("chips").innerHTML=CATS.map(([id,t])=>[id,t,WALKS.filter(w=>w.c.includes(id)).length]).filter(x=>x[2]).map(([id,t,k])=>`<button class="chip" type="button" data-c="${id}">${t}<sup>${k}</sup></button>`).join("");
 $("chips").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;sel.has(b.dataset.c)?sel.delete(b.dataset.c):sel.add(b.dataset.c);render()};
 $("clr").onclick=()=>{sel.clear();render()};
 $("q").oninput=render;
-if(matchMedia("(max-width:900px)").matches)$("cats").open=false;
 render();
 }</script></body></html>
